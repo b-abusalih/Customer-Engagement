@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: Please cite the journal article below and record the repository commit you used.
+type: dataset
+title: Customer engagement | Brand interaction graph splits
+authors:
+- family-names: Abu-Salih
+  given-names: Bilal
+url: https://github.com/b-abusalih/Customer-Engagement
+keywords:
+- knowledge-graph
+- customer-engagement
+- brand-advocacy
+- link-prediction
+- microblogging
+- dataset
+preferred-citation:
+  type: article
+  title: Temporal knowledge graph embeddings for brand advocate prediction in microblogging
+  authors:
+  - family-names: Abu-Salih
+    given-names: Bilal
+  - family-names: Alotaibi
+    given-names: Salihah
+  - family-names: Alanazi
+    given-names: Albandari Lafi
+  - family-names: Elshqeirat
+    given-names: Basima
+  - family-names: Issa
+    given-names: Tomayess
+  - family-names: Almiani
+    given-names: Muder
+  - family-names: Aljaafari
+    given-names: Mohammed
+  journal: Cluster Computing
+  year: 2026
+  volume: 29
+  start: '178'
+  doi: 10.1007/s10586-026-05989-y
+  url: https://doi.org/10.1007/s10586-026-05989-y
