@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-labelledby="title desc"><title id="title">Interactions by relation</title><desc id="desc">2,072 triples across the three splits</desc><g font-family="Arial, Liberation Sans, Helvetica, sans-serif">
+<rect x="0" y="0" width="1000" height="380" rx="14" fill="#F5F9FB"/>
+<rect x="0" y="0" width="9" height="380" rx="0" fill="#007970"/>
+<text x="36" y="45" fill="#142F46" font-size="29" font-weight="700" text-anchor="start">Interactions by relation</text>
+<text x="966" y="44" fill="#38576E" font-size="18" font-weight="400" text-anchor="end">2,072 triples across the three splits</text>
+<path d="M36 66 L966 66" fill="none" stroke="#DCE6EC" stroke-width="2"/>
+<text x="36" y="103" fill="#142F46" font-size="21" font-weight="700" text-anchor="start">follows</text>
+<rect x="300" y="87" width="448" height="15" rx="2" fill="#DCE6EC"/>
+<rect x="300" y="87" width="448.0" height="15" rx="2" fill="#007970"/>
+<text x="853" y="103" fill="#142F46" font-size="21" font-weight="700" text-anchor="end">1,310</text>
+<text x="964" y="103" fill="#38576E" font-size="20" font-weight="400" text-anchor="end">63.2%</text>
+<text x="36" y="139" fill="#142F46" font-size="21" font-weight="700" text-anchor="start">refers_family_or_friend</text>
+<rect x="300" y="123" width="448" height="15" rx="2" fill="#DCE6EC"/>
+<rect x="300" y="123" width="75.57862595419847" height="15" rx="2" fill="#2E5FA3"/>
+<text x="853" y="139" fill="#142F46" font-size="21" font-weight="700" text-anchor="end">221</text>
+<text x="964" y="139" fill="#38576E" font-size="20" font-weight="400" text-anchor="end">10.7%</text>
+<text x="36" y="175" fill="#142F46" font-size="21" font-weight="700" text-anchor="start">attends_event</text>
+<rect x="300" y="159" width="448" height="15" rx="2" fill="#DCE6EC"/>
+<rect x="300" y="159" width="60.87328244274809" height="15" rx="2" fill="#2E5FA3"/>
+<text x="853" y="175" fill="#142F46" font-size="21" font-weight="700" text-anchor="end">178</text>
+<text x="964" y="175" fill="#38576E" font-size="20" font-weight="400" text-anchor="end">8.6%</text>
+<text x="36" y="211" fill="#142F46" font-size="21" font-weight="700" text-anchor="start">uses_brand_hashtag</text>
+<rect x="300" y="195" width="448" height="15" rx="2" fill="#DCE6EC"/>
+<rect x="300" y="195" width="60.87328244274809" height="15" rx="2" fill="#2E5FA3"/>
+<text x="853" y="211" fill="#142F46" font-size="21" font-weight="700" text-anchor="end">178</text>
+<text x="964" y="211" fill="#38576E" font-size="20" font-weight="400" text-anchor="end">8.6%</text>
+<text x="36" y="247" fill="#142F46" font-size="21" font-weight="700" text-anchor="start">recommends</text>
+<rect x="300" y="231" width="448" height="15" rx="2" fill="#DCE6EC"/>
+<rect x="300" y="231" width="19.835114503816794" height="15" rx="2" fill="#2E5FA3"/>
+<text x="853" y="247" fill="#142F46" font-size="21" font-weight="700" text-anchor="end">58</text>
+<text x="964" y="247" fill="#38576E" font-size="20" font-weight="400" text-anchor="end">2.8%</text>
+<text x="36" y="283" fill="#142F46" font-size="21" font-weight="700" text-anchor="start">participate_in_polls</text>
+<rect x="300" y="267" width="448" height="15" rx="2" fill="#DCE6EC"/>
+<rect x="300" y="267" width="15.389312977099237" height="15" rx="2" fill="#2E5FA3"/>
+<text x="853" y="283" fill="#142F46" font-size="21" font-weight="700" text-anchor="end">45</text>
+<text x="964" y="283" fill="#38576E" font-size="20" font-weight="400" text-anchor="end">2.2%</text>
+<text x="36" y="319" fill="#142F46" font-size="21" font-weight="700" text-anchor="start">mentioned</text>
+<rect x="300" y="303" width="448" height="15" rx="2" fill="#DCE6EC"/>
+<rect x="300" y="303" width="14.705343511450382" height="15" rx="2" fill="#2E5FA3"/>
+<text x="853" y="319" fill="#142F46" font-size="21" font-weight="700" text-anchor="end">43</text>
+<text x="964" y="319" fill="#38576E" font-size="20" font-weight="400" text-anchor="end">2.1%</text>
+<text x="36" y="355" fill="#142F46" font-size="21" font-weight="700" text-anchor="start">shares</text>
+<rect x="300" y="339" width="448" height="15" rx="2" fill="#DCE6EC"/>
+<rect x="300" y="339" width="13.337404580152672" height="15" rx="2" fill="#2E5FA3"/>
+<text x="853" y="355" fill="#142F46" font-size="21" font-weight="700" text-anchor="end">39</text>
+<text x="964" y="355" fill="#38576E" font-size="20" font-weight="400" text-anchor="end">1.9%</text>
+</g></svg>
